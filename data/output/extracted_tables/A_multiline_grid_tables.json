@@ -1,0 +1,46 @@
+[
+    {
+        "source_file": "A_multiline_grid.pdf",
+        "page_number": 1,
+        "table_id": 1,
+        "table_type": "GRID",
+        "bbox": [
+            84.62400436401367,
+            135.6199951171875,
+            516.7000122070312,
+            361.72999572753906
+        ],
+        "headers": [
+            "Employee ID",
+            "Name",
+            "Remarks"
+        ],
+        "rows": [
+            [
+                "1001",
+                "Rahul Sharma",
+                "Joined in 2021\nPromoted in 2023"
+            ],
+            [
+                "1002",
+                "Anjali Mehta",
+                "On maternity leave\nReturning next quarter"
+            ],
+            [
+                "1003",
+                "Preethi Nair",
+                "Shift based\nNight rotation"
+            ],
+            [
+                "1004",
+                "Amar Singh",
+                "Transferred from Delhi\nOperations division"
+            ],
+            [
+                "1005",
+                "Meghna Iyer",
+                "Senior Analyst\nTeam Lead"
+            ]
+        ]
+    }
+]

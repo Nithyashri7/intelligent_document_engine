@@ -1,0 +1,1404 @@
+[
+    {
+        "source_file": "Prot_000.pdf",
+        "page_number": 5,
+        "table_id": 1,
+        "table_type": "GRID",
+        "bbox": [
+            66.60000228881836,
+            123.47998046875,
+            558.239990234375,
+            166.32000732421875
+        ],
+        "headers": [
+            "Document",
+            "Date of issue"
+        ],
+        "rows": [
+            [
+                "V1.0",
+                "22 Feb 2017"
+            ],
+            [
+                "V1.1",
+                "16 May 2017"
+            ]
+        ]
+    },
+    {
+        "source_file": "Prot_000.pdf",
+        "page_number": 6,
+        "table_id": 1,
+        "table_type": "COLSPAN",
+        "bbox": [
+            66.58400217692058,
+            135.3599853515625,
+            558.1359944661458,
+            743.8799896240234
+        ],
+        "headers": [
+            "TITLE OF TRIAL\nA Phase II, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Safety and\nEfficacy of TJ301 (FE 999301) Administered Intravenously in Patients with Active Ulcerative\nColitis - Coordinating Investigator\nProf. Dr. Minhu Chen\nChair, Department of Gastroenterology and Hepatology\nVice President\nThe First Affiliated Hospital, Sun Yat-sen University\n58 Zhongshan Road, Guangzhou, China",
+            "TITLE OF TRIAL\nA Phase II, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Safety and\nEfficacy of TJ301 (FE 999301) Administered Intravenously in Patients with Active Ulcerative\nColitis - None"
+        ],
+        "rows": [
+            [
+                "Expert committee\nProf. Dr. Stefan Schreiber\nUniversity Hospital Schleswig-Holstein Arnold-Heller-Str. 3 24105 Kiel Germany",
+                null
+            ],
+            [
+                "Investigators\nMulticenter, international across Mainland China, Taiwan, Republic of Korea and Australia.",
+                null
+            ],
+            [
+                "TRIAL SITES\nThe trial will be conducted at 25-30 sites globally.",
+                null
+            ],
+            [
+                "PLANNED TRIAL PERIOD\nFirst patient first visit: 3rd Quarter 2017\nLast patient last visit: 1st Quarter 2020",
+                "CLINICAL PHASE\n2"
+            ],
+            [
+                "OBJECTIVES\nPrimary Objective\n• To explorate the safety and efficacy of TJ301 in patients with active ulcerative colitis.\nSecondary Objectives\n• To investigate the pharmacokinetics (PK) of TJ301 in patients with active ulcerative colitis.\n• To investigate the pharmacodynamics (PD) of TJ301 in patients with active ulcerative\ncolitis.\n• To investigate immunogenicity of TJ301 in patients with active ulcerative colitis.\nExploratory Objectives",
+                null
+            ],
+            [
+                "",
+                null
+            ]
+        ]
+    },
+    {
+        "source_file": "Prot_000.pdf",
+        "page_number": 44,
+        "table_id": 1,
+        "table_type": "MULTI_LEVEL",
+        "bbox": [
+            76.87000195185344,
+            117.43999481201172,
+            809.530019124349,
+            495.97715541294644
+        ],
+        "headers": [
+            "Trial Activity - Week",
+            "Run-in - ",
+            "Screening Period - ",
+            "Screening Period - ",
+            "Treatment Period - 0",
+            "Treatment Period - ",
+            "Treatment Period - 1",
+            "Treatment Period - ",
+            "Treatment Period - 2",
+            "Treatment Period - 4",
+            "Treatment Period - 6",
+            "Treatment Period - 8",
+            "Treatment Period - 10",
+            "Treatment Period - ",
+            "Treatment Period - ",
+            "Treatment Period - ",
+            "Treatment Period - 12",
+            "Follow-up Period - ",
+            "Follow-up Period - 15"
+        ],
+        "rows": [
+            [
+                "Day(s)",
+                "",
+                "-28 to -6",
+                "-5 to -1",
+                "0",
+                "2",
+                "6",
+                "10",
+                "14",
+                "28",
+                "42",
+                "56",
+                "70",
+                "72",
+                "76",
+                "80",
+                "84",
+                "90",
+                "105"
+            ],
+            [
+                "Allowed window for visit (days)",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "±1",
+                "±1",
+                "±1",
+                "±1",
+                "±2",
+                "±2",
+                "±2",
+                "",
+                "",
+                "±1",
+                "±2",
+                "±2",
+                "±2"
+            ],
+            [
+                "Visits",
+                "Visit 0\nStabilization",
+                "Visit 1\nScreening",
+                "Visit 1.1\nBaseline",
+                "Visit 2\nBaseline",
+                "V 2.1",
+                "V 2.2",
+                "V2.3",
+                "V 3",
+                "V 4",
+                "V 5",
+                "V 6",
+                "V 7",
+                "V 7.1",
+                "V 7.2",
+                "V7.3",
+                "V 8\n(EoT Visit)",
+                "V 8.1",
+                "V 9 (Safety\nFollow-up\nVisit)"
+            ],
+            [
+                "Informed consent",
+                "•",
+                "•a",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Inclusion/exclusion criteria",
+                "",
+                "•",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Stable conventional treatment",
+                "•",
+                "•",
+                "•",
+                "•",
+                "",
+                "",
+                "",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "•"
+            ],
+            [
+                "HIV, HBV, HCV, EBV, CMV\ntest",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "TB test",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "•"
+            ],
+            [
+                "Randomisation",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Demographics",
+                "•",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Alcohol and tobacco habits",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Medical and surgical history",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "UC medical history,\nconfirmation of UC diagnosis,\nand previous UC therapy",
+                "•",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Urine screening for drugs of\nabuse",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Endoscopyb including biopsy\nsampling",
+                "",
+                "•c",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                ""
+            ],
+            [
+                "Diary dispensing",
+                "",
+                "•",
+                "•",
+                "•",
+                "",
+                "",
+                "",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Diary reviewd",
+                "",
+                "",
+                "•",
+                "•",
+                "",
+                "",
+                "",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                ""
+            ],
+            [
+                "Efficacy evaluation (full Mayo\nscore)",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                ""
+            ],
+            [
+                "Efficacy evaluation (9-point\npartial Mayo score)",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                ""
+            ],
+            [
+                "Blood sampling for PK\nassessmentse",
+                "",
+                "",
+                "",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•"
+            ],
+            [
+                "Faeces sampling for calprotectin",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                ""
+            ]
+        ]
+    },
+    {
+        "source_file": "Prot_000.pdf",
+        "page_number": 45,
+        "table_id": 1,
+        "table_type": "MULTI_LEVEL",
+        "bbox": [
+            76.90588423785042,
+            100.64000701904297,
+            809.5341366038602,
+            347.7720092773437
+        ],
+        "headers": [
+            "Trial Activity - Week",
+            "Run-in - ",
+            "Screening Period - ",
+            "Screening Period - ",
+            "Treatment Period - 0",
+            "Treatment Period - ",
+            "Treatment Period - 1",
+            "Treatment Period - ",
+            "Treatment Period - 2",
+            "Treatment Period - 4",
+            "Treatment Period - 6",
+            "Treatment Period - 8",
+            "Treatment Period - 10",
+            "Treatment Period - ",
+            "Treatment Period - ",
+            "Treatment Period - ",
+            "Treatment Period - 12",
+            "Follow-up Period - ",
+            "Follow-up Period - 15"
+        ],
+        "rows": [
+            [
+                "Day(s)",
+                "",
+                "-28 to -6",
+                "-5 to -1",
+                "0",
+                "2",
+                "6",
+                "10",
+                "14",
+                "28",
+                "42",
+                "56",
+                "70",
+                "72",
+                "76",
+                "80",
+                "84",
+                "90",
+                "105"
+            ],
+            [
+                "Allowed window for visit (days)",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "±1",
+                "±1",
+                "±1",
+                "±1",
+                "±2",
+                "±2",
+                "±2",
+                "",
+                "",
+                "±1",
+                "±2",
+                "±2",
+                "±2"
+            ],
+            [
+                "Visits",
+                "Visit 0\nStabilization",
+                "Visit 1\nScreening",
+                "Visit 1.1\nBaseline",
+                "Visit 2\nBaseline",
+                "V 2.1",
+                "V 2.2",
+                "V2.3",
+                "V 3",
+                "V 4",
+                "V 5",
+                "V 6",
+                "V 7",
+                "V 7.1",
+                "V 7.2",
+                "V7.3",
+                "V 8\n(EoT Visit)",
+                "V 8.1",
+                "V 9 (Safety\nFollow-up\nVisit)"
+            ],
+            [
+                "Blood sampling for biomarkersf",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                ""
+            ],
+            [
+                "Blood sampling for anti-TJ301\nantibodies",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "•",
+                "•",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "•"
+            ],
+            [
+                "Clinical laboratory testsg",
+                "",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "•"
+            ],
+            [
+                "Pregnancy testh",
+                "",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "•"
+            ],
+            [
+                "Stool sample for Clostridium\ndifficile assay",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Physical examinationi",
+                "",
+                "•",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "•"
+            ],
+            [
+                "Vital signsj",
+                "",
+                "•",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "•"
+            ],
+            [
+                "12-lead ECG",
+                "",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "•"
+            ],
+            [
+                "Concomitant medications\ndocumented",
+                "",
+                "•",
+                "•",
+                "•",
+                "",
+                "",
+                "",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "•"
+            ],
+            [
+                "Adverse events documented",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "•"
+            ],
+            [
+                "IMP administrationk",
+                "",
+                "",
+                "",
+                "•",
+                "",
+                "",
+                "",
+                "•",
+                "•",
+                "•",
+                "•",
+                "•",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ]
+    },
+    {
+        "source_file": "Prot_000.pdf",
+        "page_number": 47,
+        "table_id": 1,
+        "table_type": "GRID",
+        "bbox": [
+            79.5,
+            296.35223388671875,
+            792.2000122070312,
+            433.08335367838544
+        ],
+        "headers": [
+            "",
+            "Dose (day) Day 0 Day 14,28,42,56 Day 70 Day\nPre-dose End of dose Pre-dose End of dose Pre-dose End of\n-1~0 0.5 1 2 6 48 144 240 -1~0 2 -1~0 0.5 1 2 6 48 144 240 336 480 8\nADA Sampling（h） -1~0(Day 0) -1~0(Day14,28,56) 336(Day 84) 840\nBiomarker Sampling(h) -1~0(Day 0) -1~0(Day28, 56) 336(Day 84)",
+            "Day",
+            "105"
+        ],
+        "rows": [
+            [
+                "PK Subgroup:",
+                null,
+                null,
+                null
+            ],
+            [
+                "",
+                null,
+                null,
+                null
+            ],
+            [
+                "All patients:",
+                null,
+                null,
+                null
+            ],
+            [
+                "",
+                null,
+                null,
+                null
+            ],
+            [
+                "All patients:",
+                "Biomarker Sampling(h)",
+                null,
+                null
+            ]
+        ]
+    },
+    {
+        "source_file": "Prot_000.pdf",
+        "page_number": 62,
+        "table_id": 1,
+        "table_type": "COLSPAN",
+        "bbox": [
+            66.60000119890485,
+            399.5828290666853,
+            558.0666571723091,
+            738.0799967447916
+        ],
+        "headers": [
+            "An event is defined a serious - None",
+            "An event is defined a serious - None",
+            "An event is defined a serious - None",
+            "An event is defined a serious - ",
+            "An event is defined a serious - Guidance",
+            "An event is defined a serious - "
+        ],
+        "rows": [
+            [
+                null,
+                "adverse event if it:",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "",
+                null,
+                null
+            ],
+            [
+                "results in death",
+                null,
+                null,
+                "Any event resulting in a fatal outcome must be fully documented and reported,\nincluding deaths occurring within four weeks after the treatment ends and\nirrespective of the causal relationship to the IMP. The death of a patient\nenrolled in a trial is per se not an event, but an outcome.",
+                null,
+                null
+            ],
+            [
+                "is life-threatening",
+                null,
+                null,
+                "The term life-threatening refers to an adverse event in which the patient was at\nimmediate risk of death at the time of the event. It does not refer to an event,\nwhich may have caused death if it were more severe.",
+                null,
+                null
+            ],
+            [
+                "requires in-patient hospitalisation or\nprolongation of existing\nhospitalisation",
+                null,
+                null,
+                "The term hospitalisation means that the patient was admitted to hospital or that\nexisting hospitalisation was extended as a result of an event. Hospitalisation\ndescribes a period of at least 24 hours. Over-night stay for observation, stay at\nemergency room or treatment on an out-patient basis do not constitute a\nhospitalisation. However, medical judgement must always be exercised and\nwhen in doubt the case should be considered serious (i.e. if case fulfils the\ncriterion for a medically important event). Hospitalisations for administrative\nor social purposes do not constitute an SAE. Hospital admissions and/or\nsurgical operations planned before trial inclusion are not considered adverse\nevents, if the illness or disease existed before the patient was enrolled in the\ntrial, provided that the condition did not deteriorate during the trial.",
+                null,
+                null
+            ],
+            [
+                "results in persistent or significant\ndisability/incapacity",
+                null,
+                null,
+                "Disability/incapacity means a substantial disruption of a person’s ability to\nconduct normal life functions. In doubt, the decision should be left to medical",
+                null,
+                null
+            ]
+        ]
+    },
+    {
+        "source_file": "Prot_000.pdf",
+        "page_number": 63,
+        "table_id": 1,
+        "table_type": "COLSPAN",
+        "bbox": [
+            66.60000101725261,
+            100.78284563337054,
+            558.0599899291992,
+            401.3599853515625
+        ],
+        "headers": [
+            "An event is defined a serious - None",
+            "An event is defined a serious - None",
+            "An event is defined a serious - None",
+            "An event is defined a serious - ",
+            "An event is defined a serious - Guidance",
+            "An event is defined a serious - "
+        ],
+        "rows": [
+            [
+                null,
+                "adverse event if it:",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "",
+                null,
+                null
+            ],
+            [
+                "",
+                null,
+                null,
+                "judgement by the Investigator.",
+                null,
+                null
+            ],
+            [
+                "is a congenital anomaly/birth defect",
+                null,
+                null,
+                "Congenital anomaly/birth defect observed in any offspring of the patient\nconceived during treatment with the IMP.",
+                null,
+                null
+            ],
+            [
+                "is an important medical event",
+                null,
+                null,
+                "Important medical events are events that may not be immediately life-\nthreatening or result in death or hospitalisation but may jeopardise the patient\nor may require intervention to prevent one of the other outcomes listed in the\ndefinition above. Examples of important medical events include adverse\nevents that suggest a significant hazard, contraindication or precaution,\noccurrence of malignancy or development of drug dependency or drug abuse.\nMedical and scientific judgement should be exercised in deciding whether\nevents qualify as medically important.\nImportant medical events include any suspected transmission of an infectious\nagent via a medicinal product. Any organism virus or infectious particle (e.g.\nprion protein transmitting Transmissible Spongiform Encephalopathy),\npathogenic or non-pathogenic, is considered an infectious agent. A\ntransmission of an infectious agent may be suspected from clinical symptoms\nor laboratory findings indicating an infection in a patient exposed to a\nmedicinal product.",
+                null,
+                null
+            ]
+        ]
+    },
+    {
+        "source_file": "Prot_000.pdf",
+        "page_number": 89,
+        "table_id": 1,
+        "table_type": "GRID",
+        "bbox": [
+            62.68000030517578,
+            130.72000122070312,
+            744.3199869791666,
+            348.6800231933594
+        ],
+        "headers": [
+            "Definition of Stool",
+            "A stool is defined as a trip to the toilet when the patient has either a bowel movement, or passes blood alone, blood and\nmucus, or mucus only."
+        ],
+        "rows": [
+            [
+                "Rectal Bleeding",
+                "Patients should indicate the most severe category that describes the amount of blood they had in their stools for a given\nday.\nAmong the categories of rectal bleeding, “streaks of blood with stool” means streaks of blood with stool less than half\nthe time, “obvious blood with stool” means obvious blood (more than just streaks) or streaks of blood with stool most of\nthe time.\nPatients should select “No Blood Seen” in the rectal bleeding section if they do not have stool during a given day."
+            ]
+        ]
+    },
+    {
+        "source_file": "Prot_000.pdf",
+        "page_number": 91,
+        "table_id": 1,
+        "table_type": "COLLAPSED_VERTICAL",
+        "bbox": [
+            53.91999816894531,
+            370.6320068359375,
+            770.2399698893229,
+            488.9280029296875
+        ],
+        "headers": [
+            "Section",
+            ""
+        ],
+        "rows": [
+            [
+                "",
+                "Rationale"
+            ],
+            [
+                "Changed from",
+                "Changed to"
+            ],
+            [
+                "Number",
+                ""
+            ],
+            [
+                "Secondary Not applicable.",
+                "Recommended by FDA guidance"
+            ],
+            [
+                "Change",
+                "from Baseline to Week 12 in"
+            ],
+            [
+                "·",
+                ""
+            ],
+            [
+                "Endpoints",
+                "‘Ulcerative Colitis: Clinical Trial"
+            ],
+            [
+                "modified",
+                "Mayo score (=full Mayo score"
+            ],
+            [
+                "",
+                "Endpoints’, issued in August"
+            ],
+            [
+                "excluding",
+                "Physician’s Global Assessment"
+            ],
+            [
+                "",
+                "2016. Use of the full Mayo Score"
+            ],
+            [
+                "(PGA)",
+                "subscore)."
+            ],
+            [
+                "",
+                "(including Physician’s Global"
+            ],
+            [
+                "Change",
+                "from Baseline to Weeks 4, 6, 8,"
+            ],
+            [
+                "·",
+                ""
+            ],
+            [
+                "",
+                "Assessment (PGA) subscore) is"
+            ],
+            [
+                "10, and",
+                "12 in PGA score."
+            ]
+        ]
+    },
+    {
+        "source_file": "Prot_000.pdf",
+        "page_number": 92,
+        "table_id": 1,
+        "table_type": "GRID",
+        "bbox": [
+            53.95999813079834,
+            100.6320068359375,
+            770.1999715169271,
+            473.08799438476564
+        ],
+        "headers": [
+            "",
+            "",
+            "· FDA-defined remission at Week 12,\ndefined as Stool frequency subscore=0,\nRectal bleeding subscore=0, and\nEndoscopy subscore =0 or 1.",
+            "not recommended by the FDA as\nendpoint measures to support a\nmarketing application."
+        ],
+        "rows": [
+            [
+                "Throughout the\nprotocol",
+                "glucocorticosteroids",
+                "corticosteroids",
+                "‘corticosteroids’ is more\nappropriate than\n‘glucocorticosteroids’."
+            ],
+            [
+                "Cover page,\nSynopsis, 6.1",
+                "Germany",
+                "Australia",
+                "Sponsor decided to conduct the\nstudy at sites in Mainland China,\nTaiwan, Korea and Australia\ninstead of sites in Mainland China,\nTaiwan, Korea and Germany"
+            ],
+            [
+                "Version of\nProtocol or\nProtocol\nAmendment",
+                "Not applicable.",
+                "",
+                "“Version of Protocol or Protocol\nAmendment” is added."
+            ],
+            [
+                "3.1.2, also in\nSynopsis, 4.2.2\nand 9.6.2",
+                "90 patients will be centrally,\ndynamically, stratified randomly (by\nelevated ≥(3 mg/L) CRP levels, and\nstable conventional treatment (prior\ntreatment with amino salicylates,\ncorticosteroids, and immunosuppressive\ndrugs)) assigned to 3 groups (1:1:1) to\nreceive 600mg TJ301 biweekly (Q2W),\n300mg TJ301 Q2W or placebo Q2W.",
+                "90 patients will be centrally, dynamically,\nrandomly assigned to 3 groups (1:1:1) to\nreceive 600mg TJ301 biweekly (Q2W), 300mg\nTJ301 Q2W or placebo Q2W. Randomisation\nwill be stratified by prior corticosteroids\ntreatment (yes/no) and consent to participate in\nPK substudy (yes/no).",
+                "Randomisation stratification is\nclarified."
+            ]
+        ]
+    },
+    {
+        "source_file": "Prot_000.pdf",
+        "page_number": 93,
+        "table_id": 1,
+        "table_type": "GRID",
+        "bbox": [
+            53.95999813079834,
+            100.6320068359375,
+            770.1999715169271,
+            465.5279968261719
+        ],
+        "headers": [
+            "3.1.2, also in\nSynopsis, 6.1\nand 6.2.5",
+            "0.5, 1, 1.5, 6",
+            "0.5, 1, 2 (end of infusion), 6",
+            "Change the PK sampling at 1.5\nhour to 2 hour (end of infusion)."
+        ],
+        "rows": [
+            [
+                "3.3",
+                "The DSMC is an expert advisory group\ncommissioned and charged with the\nresponsibility of evaluating, primarily,\ncumulative safety data at regular\nintervals and ensuring that the benefit-\nrisk assessment of the IMP continues to\nbe favourable.",
+                "The SRC is an expert advisory group\ncommissioned and charged with the\nresponsibility of evaluating, primarily,\ncumulative safety data at regular intervals.",
+                "It is more appropriate to use SRC\nrather than DSMC as the name of\nthe committee, since the purpose\nof the committee is to review\nsafety data."
+            ],
+            [
+                "3.4.7, also in\nSynopsis",
+                "For patients not completing the trial, a\nSafety Follow-up Visit will be\nscheduled 35 days (5.8 - 6.6 half-lives\nof TJ301) after the last dose of IMP.\nFor patients completing the trial,\nlikewise a Safety Follow-up Visit will\nbe scheduled to Day 105 (Week 15).",
+                "For patients completing the trial, a Safety\nFollow-up Visit will be scheduled on Day 105\n(Week 15). For patients not completing the\ntrial, a Safety Follow-up Visit will be\nscheduled 35 days (5.8 - 6.6 half-lives of\nTJ301) after the last dose of IMP.",
+                "Editorial change."
+            ],
+            [
+                "4.1.1, also in\nSynopsis",
+                "During Day -60 to Day -6 prior to\nRandomisation, an endoscopy subscore\n≥2.",
+                "During Day -35 to Day -6 prior to\nRandomisation, an endoscopy subscore ≥2.",
+                "The endoscopy results obtained\nwithin 60 to 35 days prior to\nRandomisation may not be reliable\nas baseline."
+            ],
+            [
+                "4.1.1, also in\nSynopsis",
+                "at no less than 3 g 5-ASA per day",
+                "at no less than 2 g 5-ASA per day",
+                "To meet Taiwan guideline."
+            ]
+        ]
+    },
+    {
+        "source_file": "Prot_000.pdf",
+        "page_number": 94,
+        "table_id": 1,
+        "table_type": "GRID",
+        "bbox": [
+            39.959999084472656,
+            100.6320068359375,
+            770.1942574637277,
+            496.00000762939453
+        ],
+        "headers": [
+            "",
+            "4.1.1, also in\nSynopsis",
+            "Not applicable.",
+            "The subject should be able to read and write to\nunderstand and fill out Patient Diary.",
+            "Inclusion Criterion 8 is added. To\nget reliable patient-reported Mayo\nsubscorevia Patient Diary, the\nsubjects should be able to\nunderstand and fill out Patient\nDiary."
+        ],
+        "rows": [
+            [
+                null,
+                "4.1.2, also in\nSynopsis",
+                "indeterminate colitis",
+                "inflammatory bowel disease unclassified",
+                "The term “inflammatory bowel\ndisease unclassified” is more\npopularly used than\n“indeterminate colitis” recently."
+            ],
+            [
+                null,
+                "4.1.2, also in\nSynopsis",
+                "Presence or history of active\ntuberculosis (TB).",
+                "Presence or history of active tuberculosis (TB)\nor latent TB infection, defined as 1) a positive\nQuantiFERON-TB Gold test at Screening, or\n2) a positive T-spot test within 4 weeks of\nRandomisation and evidence of current or\nprevious pulmonary tuberculosis by chest X-\nray within 12 weeks of Randomisation.",
+                "Patients with latent TB infection\nshould be excluded from this\nstudy."
+            ],
+            [
+                null,
+                "5.1",
+                "Manufacturer: OctoPlus N.V.",
+                "Manufacturer: Octoplus Development B.V.",
+                "The name of IMP manufacturer is\ncorrected."
+            ],
+            [
+                null,
+                "5.1, also in\nSynopsis, 5.4,\n6.1",
+                "The infusion time is 2 hour±3 min.",
+                "The infusion time is 2 hours.",
+                "For some sites, it may be difficult\nto control the dosing time within\n±3 min."
+            ],
+            [
+                null,
+                "5.5.2",
+                "If the Sponsor needs to unblind a\ntreatment, the reason and the date of\nopening with signature should be",
+                "If the Sponsor needs to unblind a treatment, the\nreason and the date of opening should be\nrecorded with signature, following corporate",
+                "If the Sponsor needs to unblind a\ntreatment, it should be recorded in\nthe source documents."
+            ]
+        ]
+    },
+    {
+        "source_file": "Prot_000.pdf",
+        "page_number": 95,
+        "table_id": 1,
+        "table_type": "GRID",
+        "bbox": [
+            53.95999813079834,
+            100.6320068359375,
+            770.1999715169271,
+            485.08799438476564
+        ],
+        "headers": [
+            "",
+            "recorded, following corporate standard\noperational procedures for unplanned\nunblinding of clinical trial patients. It\nshould be recorded in the source\ndocuments that the code is broken, why,\nwhen and by whom.",
+            "standard operational procedures for unplanned\nunblinding of clinical trial patients. It should\nbe recorded in the subject’s source documents\nthat the code is broken, why, when and by\nwhom.",
+            ""
+        ],
+        "rows": [
+            [
+                "6.1, Table 1",
+                "Not applicable.",
+                "Add TB test at safety follow-up visit.\nAdd Blood sampling for anti-TJ301 antibodies\nat Visit 3.\nRemove physical examination on V3, V5 and\nV7.",
+                "TJ301 may increase the risk for\nTB.\nAn ADA sampling is added on\nDay14 (Visit 3).\nPhysical examination every 4\nweeks is sufficient."
+            ],
+            [
+                "6.1, Annotation\na for Table 1",
+                "The screening endoscopy should be\nperformed at Day -60 to Day -6 prior to\nRandomisation.",
+                "The screening endoscopy should be performed\nat Day -35 to Day -6 prior to Randomisation.",
+                "The endoscopy results obtained\nwithin 60 to 35 days prior to\nRandomisation may not be reliable\nas baseline.\nSome other footnotes for Time\nand Events Schedule have been\nupdated."
+            ],
+            [
+                "6.2.3",
+                "Not applicable.",
+                "Add diary dispensing and diary review",
+                "Missed in V1.0."
+            ],
+            [
+                "7.1.1",
+                "Not applicable.",
+                "Note that the criteria of endoscopic appearance\nassessment in this study are DIFFERENT from\nthe original criteria in (13). The Endoscopy\nsubscore is modified so that a value of 1 does not",
+                "To emphasize that the criteria of\nendoscopic appearance assessment\nin this study is DIFFERENT from\nthe original criteria of endoscopic"
+            ]
+        ]
+    },
+    {
+        "source_file": "Prot_000.pdf",
+        "page_number": 96,
+        "table_id": 1,
+        "table_type": "GRID",
+        "bbox": [
+            53.939998149871826,
+            100.6320068359375,
+            770.219970703125,
+            484.1280029296875
+        ],
+        "headers": [
+            "",
+            "",
+            "include friability. Personnel responsible for\nendoscopic evaluation should NOT refer to the\noriginal criteria.",
+            "appearance assessment."
+        ],
+        "rows": [
+            [
+                "8.3",
+                "Not applicable.",
+                "Adverse events of special interest include\nadverse events observed in earlier clinical\ndevelopment of TJ301 and those resulting from\nblocking IL-6 signaling shown by other drugs\nor investigational products.\nCertain side effects were observed early on\nduring the clinical development program for\nTJ301, including infusion-related reactions,\nheadache, nasopharyngitis, myalgia, diarrhoea,\ncough, and decreased neutrophil count. In\naddition, certain side effects were\ncharacterized during the clinical development\nof other IL-6 inhibitors (e.g. tocilizumab) and\nhave been shown to be mechanistically linked\nto its mode of action and its effect on\ninflammation. These side effects include\nneutropenia, thrombocytopenia, elevation of\nliver enzymes, lipid disorders (elevation of\ntotal cholesterol), severe infection (including\ntuberculosis), and gastrointestinal perforation.",
+                "Adverse events observed for\nTJ301 and other IL-6 inhibitors\ncan be regarded as adverse events\nof special interest."
+            ],
+            [
+                "8.5.2",
+                "Haiyan Liu\nE-mail: haiyan.liu@tigermed.net",
+                "Zhijia Han\nE-mail: zhijia.han@tigermed.net",
+                "CRO contact information is\nupdated."
+            ]
+        ]
+    },
+    {
+        "source_file": "Prot_000.pdf",
+        "page_number": 97,
+        "table_id": 1,
+        "table_type": "GRID",
+        "bbox": [
+            53.99999809265137,
+            100.68000793457031,
+            770.1599731445312,
+            231.36000061035156
+        ],
+        "headers": [
+            "Appendix 2",
+            "· TB, HIV, HBV, HCV EB, and\nCMV infection\n· Immunoglobulin M antibody titres\nin the presence of negative\nimmunoglobulin G titres to\nEpstein-Barr virus\nCytomegalovirus biopsies (if\napplicable)",
+            "· HIV (HIV-1/2 Antigen and Antibodies)\n· HBV (Hepatitis B Surface Antigen)\n· HCV (Hepatitis C Antibody)\n· TB (QuantiFERON-TB Gold or T-spot\ntest plus chest X-ray)\n· EBV [Viral capsid antigen (VCA)-IgM\ntest and VCA-IgG test]\nCMV (if applicable; CMV DNA load by real-\ntime polymerase chain reaction assay)",
+            "Add more detailed instruction for\nscreening of TB, HIV, HBV, HCV\nEBV, and CMV infection."
+        ],
+        "rows": []
+    }
+]

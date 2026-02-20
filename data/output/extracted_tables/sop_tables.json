@@ -1,0 +1,60 @@
+[
+    {
+        "source_file": "sop.pdf",
+        "page_number": 1,
+        "table_id": 1,
+        "table_type": "COLLAPSED_VERTICAL",
+        "bbox": [
+            72.26400375366211,
+            72.239990234375,
+            539.8599853515625,
+            366.2899932861328
+        ],
+        "headers": [
+            "Policy",
+            "Title"
+        ],
+        "rows": [
+            [
+                "1",
+                "KCMC Data Security"
+            ],
+            [
+                "2",
+                "CRF and Questionnaire Completion"
+            ],
+            [
+                "3",
+                "CRF Quality Assurance"
+            ],
+            [
+                "4",
+                "CRF Data Entry ACTG"
+            ],
+            [
+                "5",
+                "CRF Data Entry"
+            ],
+            [
+                "6",
+                "CRF Scanning"
+            ],
+            [
+                "7",
+                "CRF Filing"
+            ],
+            [
+                "8",
+                "KCMC/Duke International"
+            ],
+            [
+                "9",
+                "Power Failure During Data Entry"
+            ],
+            [
+                "10",
+                "ACTG Query Resolution"
+            ]
+        ]
+    }
+]

@@ -1,0 +1,46 @@
+[
+    {
+        "source_file": "employee_location.pdf",
+        "page_number": 1,
+        "table_id": 1,
+        "table_type": "GRID",
+        "bbox": [
+            72.26400375366211,
+            72.239990234375,
+            451.3000030517578,
+            163.22003173828125
+        ],
+        "headers": [
+            "S.No",
+            "Employee Id",
+            "Employee Location"
+        ],
+        "rows": [
+            [
+                "1",
+                "11441",
+                "Mumbai"
+            ],
+            [
+                "2",
+                "11442",
+                "Delhi"
+            ],
+            [
+                "3",
+                "11453",
+                "Hyderabad"
+            ],
+            [
+                "4",
+                "11345",
+                "Chennai"
+            ],
+            [
+                "5",
+                "11567",
+                "Bangalore"
+            ]
+        ]
+    }
+]

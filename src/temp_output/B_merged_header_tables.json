@@ -1,0 +1,52 @@
+[
+    {
+        "source_file": "B_merged_header.pdf",
+        "page_number": 1,
+        "table_id": 1,
+        "table_type": "COLSPAN",
+        "bbox": [
+            84.62400436401367,
+            140.780029296875,
+            516.7000122070312,
+            318.0500183105469
+        ],
+        "headers": [
+            "Employee Salary Details - ID",
+            "Employee Salary Details - Name",
+            "Employee Salary Details - Basic Salary",
+            "Employee Salary Details - Bonus"
+        ],
+        "rows": [
+            [
+                "1",
+                "Rahul",
+                "40000",
+                "5000"
+            ],
+            [
+                "2",
+                "Anjali",
+                "50000",
+                "6000"
+            ],
+            [
+                "3",
+                "Preethi",
+                "60000",
+                "7000"
+            ],
+            [
+                "4",
+                "Amar",
+                "80000",
+                "9000"
+            ],
+            [
+                "5",
+                "Meghna",
+                "100000",
+                "12000"
+            ]
+        ]
+    }
+]
